@@ -309,11 +309,6 @@ async def cmd_help(update: Update, context: ContextTypes.DEFAULT_TYPE):
     )
     await update.message.reply_html(help_text)
 
-# =======================
-# باقي الأوامر والألعاب و song search
-# =======================
-# ... (يمكنك نسخ باقي الأوامر كما هي من الكود الأصلي لأن هذا الجزء لا يحتاج تعديل كبير)
-
 # -------------------------
 # ===== Startup ========
 # -------------------------

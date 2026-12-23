@@ -334,3 +334,4 @@ if __name__ == "__main__":
     application = build_app()
     print("Ultimate Anime Bot is running...")
     application.run_polling()
+

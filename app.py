@@ -46,9 +46,9 @@ except Exception:
 # -------------------------
 # ========== CONFIG =======
 # -------------------------
-TOKEN = "7874808864:AAFvzeVXwjfN_me0i149gQz6ROZvlGa9NC8"  # <-- ضع توكن البوت هنا
-YOUR_ID = 6400336665               # <-- ضع ID حسابك هنا
-GROUP_OWNER_ID = 6659611371        # <-- ضع ID مالك القروب
+TOKEN = "YOUR_TOKEN" 
+YOUR_ID = 
+GROUP_OWNER_ID =
 
 DATA_FILE = "bot_data.json"
 AUTO_MSG_INTERVAL = 600
